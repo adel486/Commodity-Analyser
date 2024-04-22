@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <group android:checkableBehavior="single">
+
+    <item
+        android:id="@+id/action_home"
+        android:title="Home"
+        android:icon="@drawable/ic_home"/>
+
+    <item
+        android:id="@+id/action_price"
+        android:title="Prices"
+        android:icon="@drawable/ic_bar_graph" />
+
+    <item
+        android:id="@+id/action_items"
+        android:title="Items"
+        android:icon="@drawable/ic_commodity" />
+
+    <item
+        android:id="@+id/action_chat"
+        android:title="Chat"
+        android:icon="@drawable/ic_chat" />
+
+
+    <item
+        android:id="@+id/action_news"
+        android:title="News"
+        android:icon="@drawable/ic_newspaper"/>
+
+    </group>
+
+</menu>
